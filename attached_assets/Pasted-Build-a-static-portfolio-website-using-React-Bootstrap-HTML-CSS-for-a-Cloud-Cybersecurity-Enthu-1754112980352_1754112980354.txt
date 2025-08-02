@@ -1,0 +1,134 @@
+Build a static portfolio website using React, Bootstrap, HTML/CSS, for a Cloud & Cybersecurity Enthusiast named Gaurav Kumar.
+The website must include a cloud-themed animated background, a day/night mode toggle, and social media integration.
+Make it fully responsive and modern, with smooth scroll animations.
+
+🔧 Tech Stack:
+React (functional components, hooks)
+
+Bootstrap 5
+
+CSS3 + optional custom animations
+
+FontAwesome for icons
+
+LocalStorage for theme persistence
+
+📌 Sections & Features:
+🧭 Navbar (Sticky)
+Name/Logo: Gaurav Kumar
+
+Links: Home, About, Skills, Experience, Projects, Certifications, Education, Contact
+
+🌙 Toggle Button: Light/Dark theme switcher (React state + localStorage)
+
+Social Icons:
+
+GitHub: https://github.com/gaurav2003aws
+
+LinkedIn: www.linkedin.com/in/gauravkumar-aws
+
+Instagram: @mr_speedy_2003
+
+🎯 Hero Section
+Headline: "Hi, I’m Gaurav — Cloud & Security Enthusiast"
+
+Subheadline: "AWS Cloud Practitioner | Tech-Savvy Fresher | Security-Aware Developer"
+
+Buttons:
+
+Download Resume
+
+Connect on LinkedIn
+
+Background:
+
+Subtle animated clouds (CSS keyframes or SVG floating effect)
+
+👤 About Section
+Location: Dombivli, Maharashtra
+
+Email: gaurav9162212287@gmail.com
+
+LinkedIn: linkedin.com/in/gauravkumar-aws
+
+Bio:
+
+Motivated fresher with interest in IT infrastructure and cybersecurity. Proficient in AWS, automation, and user training. Quick learner and problem solver.
+
+⚙️ Skills Section (Cards or Grid)
+Cloud: EC2, S3, Lambda, Route 53, IAM
+
+Programming: Python, Flask, HTML, CSS, Bootstrap
+
+Databases: MySQL, DynamoDB
+
+Tools: GitHub, Ubuntu, Windows, AD
+
+Soft Skills: Leadership, Public Speaking, Communication
+
+💼 Experience
+AWS Cloud Practitioner Intern, Magic Bus (May 2025 – Present)
+
+Cyber Warrior Secretary, Quick Heal (Jul 2024 – Oct 2024)
+
+Cyber Warrior Intern, Quick Heal (Oct 2023 – Dec 2023)
+
+🛠 Projects
+Magic Secure Toolkit – Web app to validate suspicious URLs, IPs, DNS, Emails
+
+Blood Bank Management System – Django-based final year project for managing donations, inventory, requests
+
+📜 Certifications
+AWS Cloud Practitioner – Jul 2025
+
+DevOps with AWS – Infosys Springboard
+
+Career Essentials in AI & System Admin – Microsoft + LinkedIn
+
+🎓 Education
+B.Sc. IT – Pragati College, CGPA 9.45 (2022–2025)
+
+HSC – GR Patil College – 67% (2022)
+
+SSC – Gyan Vikas High School – 78% (2020)
+
+📞 Contact
+Form: Name, Email, Message
+
+Static Info:
+
+Email: gaurav9162212287@gmail.com
+
+Phone: 9162212287
+
+LinkedIn: linkedin.com/in/gauravkumar-aws
+
+GitHub: github.com/gaurav2003aws
+
+Instagram: @mr_speedy_2003
+
+🔚 Footer
+Social icons (LinkedIn, GitHub, Instagram)
+
+Theme toggle icon (optional here too)
+
+Copyright © Gaurav Kumar 2025
+
+🎨 Styling Instructions
+Theme toggle:
+
+Light mode (default) + Dark mode
+
+Use React useState, useEffect, and localStorage to persist user choice
+
+Cloud background:
+
+CSS animated SVG or floating elements in Hero section
+
+Animations:
+
+Use AOS or react-reveal for scroll effects
+
+Responsive Design:
+
+Bootstrap Grid + Media Queries
